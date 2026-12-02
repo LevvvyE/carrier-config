@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SAMPLE ONLY. Shows the layout the Remote Carrier Config POC reads. It deliberately contains no
+  real DISH values (no carrier_certificate_string_array, no APNs); just harmless, visible keys so a
+  test device can show the override taking effect. The real build uses DISH's own
+  carrier_config_mccmnc_*.xml files with override blocks added at the end.
+
+  Matching (unchanged from the shipping app): a <carrier_config> block applies only if every
+  attribute on it matches the SIM. gid1/gid2 are case-insensitive. This POC adds `override`,
+  matched against the 4-hex-digit id in the SIM's EF 4457 record. Blocks merge top to bottom, so
+  override blocks go last.
+-->
+<carrier_config_list>
+    <carrier_config>
+        <string name="carrier_name_string">RCC Default</string>
+        <boolean name="carrier_name_override_bool" value="true"/>
+    </carrier_config>
+
+    <carrier_config override="0007">
+        <string name="carrier_name_string">RCC Test 0007</string>
+    </carrier_config>
+
+    <carrier_config override="0008">
+        <string name="carrier_name_string">RCC Test 0008</string>
+        <int name="carrier_name_display_condition_int" value="3"/>
+    </carrier_config>
+</carrier_config_list>

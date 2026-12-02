@@ -1,14 +1,44 @@
 # carrier-config
 
-Test carrier config files for the Remote Carrier Config POC app.
+Hosting for the Remote Carrier Config POC. It mirrors the shipping DISH carrier app's layout: a
+small `version.json` and a `confs.zip` bundle of `carrier_config_mccmnc_*.xml` files.
 
-The app reads a config ID and version from the SIM (EF 4457, record 7) and downloads:
+```
+secureConfs/
+  version.json          { "VERSION_CODE": "N", "URL": ".../confs.zip" }
+  confs.zip             built from confs/ by build-bundle.sh
+  confs/
+    carrier_config_mccmnc_313340.xml   sample PLMN file with override blocks
+build-bundle.sh         rebuilds confs.zip and bumps version.json
+```
 
-    https://levvvye.github.io/carrier-config/override/<config id>/<version>/cc_v1.xml
+## How the app uses it
 
-IDs and versions are 4 lowercase hex digits, for example `override/0007/0003/cc_v1.xml`.
+1. The app checks `version.json` (every 25 h, on SIM load, on boot, and when a SIM selects an
+   override not yet installed). If `VERSION_CODE` is higher than what's installed, it downloads
+   `confs.zip` and unzips the `confs/` files into the app's private storage.
+2. When telephony asks for config, the app opens `carrier_config_mccmnc_<PLMN>.xml` and merges every
+   `<carrier_config>` block whose attributes match the SIM: `gid1`/`gid2` (case-insensitive) and the
+   new `override` attribute, matched to the 4-hex-digit id in the SIM's EF 4457 record.
 
-To add a config or a new version, add a new folder and commit. Don't edit a published
-version; publish a new one instead.
+## The `override` attribute
 
-Everything here is public. Don't put anything sensitive in these files.
+A block with `override="0008"` applies only to a SIM whose record selects id `0008`. A SIM with no
+override gets the generic and GID blocks only. Put override blocks at the end of the file so they
+win. To change an override, edit the file, run `build-bundle.sh`, and push.
+
+## Editing
+
+```
+# edit secureConfs/confs/carrier_config_mccmnc_313340.xml
+./build-bundle.sh          # rebuilds confs.zip, bumps version.json
+git add -A && git commit -m "config: ..." && git push
+```
+
+## Notes
+
+- Everything here is public (GitHub Pages). Keep real carrier secrets out of it. The sample file
+  carries no certificate or APN values.
+- Production (their build) keeps the DISH jar-signature check on `confs.zip` before trusting it; the
+  POC does a safe unzip (HTTPS-only, host-pinned, size caps, zip-slip guarded) without that
+  signature step.
