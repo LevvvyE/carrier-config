@@ -8,7 +8,7 @@ secureConfs/
   version.json          { "VERSION_CODE": "N", "URL": ".../confs.zip" }
   confs.zip             built from confs/ by build-bundle.sh
   confs/
-    carrier_config_mccmnc_313340.xml   sample PLMN file with override blocks
+    carrier_config_mccmnc_*.xml        DISH 8.1.0 files; 313340 has an override="0008" test block
 build-bundle.sh         rebuilds confs.zip and bumps version.json
 ```
 
@@ -37,8 +37,10 @@ git add -A && git commit -m "config: ..." && git push
 
 ## Notes
 
-- Everything here is public (GitHub Pages). Keep real carrier secrets out of it. The sample file
-  carries no certificate or APN values.
+- Everything here is public (GitHub Pages). The `confs/` files are DISH's 8.1.0 carrier config
+  files (the same ones inside the 8.1.0 APK), with a test override block appended to 313340.
+- The app only downloads a bundle whose `VERSION_CODE` is above its own `versionCode` (80100 for
+  the 8.1.0-based test build), so keep the version above that.
 - Production (their build) keeps the DISH jar-signature check on `confs.zip` before trusting it; the
   POC does a safe unzip (HTTPS-only, host-pinned, size caps, zip-slip guarded) without that
   signature step.

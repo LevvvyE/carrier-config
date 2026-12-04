@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<carrier_config_list>
+    <carrier_config>
+        <string-array name="carrier_certificate_string_array" num="4">
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+        <string-array name="carrier_vvm_package_name_string_array" num="1">
+            <item value="com.dish.vvm"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="3432">
+    </carrier_config>
+    <carrier_config gid1="3444">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="key_enable_dsds" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="3430">
+    </carrier_config>
+    <carrier_config gid1="3442">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="key_enable_dsds" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="3434">
+    </carrier_config>
+    <carrier_config gid1="3446">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="key_enable_dsds" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="3436">
+    </carrier_config>
+    <carrier_config gid1="3448">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="key_enable_dsds" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="3440">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="key_enable_dsds" value="true"/>
+        <string-array name="carrier_certificate_string_array" num="5">
+            <item value="70d0bfcd7ae6b6e831ae7d1c16a641cb3eb489129d3a5ed168a760c94d50a8b4"/>
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="3450">
+    </carrier_config>
+    <carrier_config gid1="3452">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+    </carrier_config>
+
+</carrier_config_list>

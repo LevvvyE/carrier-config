@@ -1,27 +1,71 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!--
-  SAMPLE ONLY. Shows the layout the Remote Carrier Config POC reads. It deliberately contains no
-  real DISH values (no carrier_certificate_string_array, no APNs); just harmless, visible keys so a
-  test device can show the override taking effect. The real build uses DISH's own
-  carrier_config_mccmnc_*.xml files with override blocks added at the end.
-
-  Matching (unchanged from the shipping app): a <carrier_config> block applies only if every
-  attribute on it matches the SIM. gid1/gid2 are case-insensitive. This POC adds `override`,
-  matched against the 4-hex-digit id in the SIM's EF 4457 record. Blocks merge top to bottom, so
-  override blocks go last.
--->
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <carrier_config_list>
     <carrier_config>
-        <string name="carrier_name_string">RCC Default</string>
-        <boolean name="carrier_name_override_bool" value="true"/>
+        <string name="httpParams">X-MDN: ##LINE1##</string>
+        <string-array name="carrier_certificate_string_array" num="4">
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+        <string-array name="carrier_vvm_package_name_string_array" num="1">
+            <item value="com.dish.vvm"/>
+        </string-array>
     </carrier_config>
-
-    <carrier_config override="0007">
-        <string name="carrier_name_string">RCC Test 0007</string>
+    <carrier_config gid1="6332">
     </carrier_config>
-
+    <carrier_config gid1="6732">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6336">
+    </carrier_config>
+    <carrier_config gid1="6736">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6538">
+        <string-array name="carrier_certificate_string_array" num="5">
+            <item value="70d0bfcd7ae6b6e831ae7d1c16a641cb3eb489129d3a5ed168a760c94d50a8b4"/>
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="6738">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6630">
+    </carrier_config>
+    <carrier_config gid1="6830">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="7330">
+    </carrier_config>
+    <carrier_config gid1="7530">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6636">
+    </carrier_config>
+    <carrier_config gid1="6836">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6838">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <!-- SIM override test (ID 0008). Applies only to a SIM whose EF 4457 record 7 holds
+         B4 04 00 08 00 01. Keep override blocks last so they win.
+         Locks APN editing and renames the carrier so the change is easy to see. -->
     <carrier_config override="0008">
-        <string name="carrier_name_string">RCC Test 0008</string>
-        <int name="carrier_name_display_condition_int" value="3"/>
+        <boolean name="apn_expand_bool" value="false"/>
+        <boolean name="allow_adding_apns_bool" value="false"/>
+        <boolean name="carrier_name_override_bool" value="true"/>
+        <string name="carrier_name_string">Boost Test 0008</string>
     </carrier_config>
 </carrier_config_list>
