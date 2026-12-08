@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<carrier_config_list>
+    <carrier_config>
+        <string name="httpParams">X-MDN: ##LINE1##</string>
+        <string-array name="carrier_certificate_string_array" num="4">
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+        <string-array name="carrier_vvm_package_name_string_array" num="1">
+            <item value="com.dish.vvm"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="6332">
+    </carrier_config>
+    <carrier_config gid1="6732">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6336">
+    </carrier_config>
+    <carrier_config gid1="6736">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6538">
+        <string-array name="carrier_certificate_string_array" num="5">
+            <item value="70d0bfcd7ae6b6e831ae7d1c16a641cb3eb489129d3a5ed168a760c94d50a8b4"/>
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="6738">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6630">
+    </carrier_config>
+    <carrier_config gid1="6830">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="7330">
+    </carrier_config>
+    <carrier_config gid1="7530">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6636">
+    </carrier_config>
+    <carrier_config gid1="6836">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <carrier_config gid1="6838">
+        <boolean name="always_show_primary_signal_bar_in_opportunistic_network_boolean" value="true"/>
+        <boolean name="is_opportunistic_subscription_bool" value="true"/>
+    </carrier_config>
+    <!-- Passpoint: test profile A, matches by PLMN 313/340 (no RCOI). IMSI privacy on. -->
+    <carrier_config override="0010">
+        <string-array name="wifi.passpoint_profiles_string_array" num="1">
+            <item value='&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;PasspointProfile&gt;&lt;PPSMO&gt;&lt;![CDATA[&lt;MgmtTree xmlns="syncml:dmddf1.2"&gt;&lt;VerDTD&gt;1.2&lt;/VerDTD&gt;&lt;Node&gt;&lt;NodeName&gt;PerProviderSubscription&lt;/NodeName&gt;&lt;RTProperties&gt;&lt;Type&gt;&lt;DDFName&gt;urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0&lt;/DDFName&gt;&lt;/Type&gt;&lt;/RTProperties&gt;&lt;Node&gt;&lt;NodeName&gt;i001&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;HomeSP&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;FriendlyName&lt;/NodeName&gt;&lt;Value&gt;Test Profile A (PLMN)&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;FQDN&lt;/NodeName&gt;&lt;Value&gt;plmn.passpoint.test&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;Credential&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;Realm&lt;/NodeName&gt;&lt;Value&gt;wlan.mnc340.mcc313.3gppnetwork.org&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;SIM&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;IMSI&lt;/NodeName&gt;&lt;Value&gt;313340*&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;EAPType&lt;/NodeName&gt;&lt;Value&gt;23&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/MgmtTree&gt;]]&gt;&lt;/PPSMO&gt;&lt;/PasspointProfile&gt;'/>
+        </string-array>
+        <int name="wifi.carrier_profiles_version_int" value="1796744094"/>
+        <string name="imsi_key_download_url_string">https://gist.githubusercontent.com/LevvvyE/f1212fbbd3eacaa7fec5a5a7849b4588/raw/imsi_key.json</string>
+        <int name="imsi_key_availability_int" value="2"/>
+        <boolean name="allow_metered_network_for_cert_download_bool" value="true"/>
+    </carrier_config>
+    <!-- Passpoint: test profile B, matches by RCOI 02B057 (lab test value). IMSI privacy on. -->
+    <carrier_config override="0011">
+        <string-array name="wifi.passpoint_profiles_string_array" num="1">
+            <item value='&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;PasspointProfile&gt;&lt;PPSMO&gt;&lt;![CDATA[&lt;MgmtTree xmlns="syncml:dmddf1.2"&gt;&lt;VerDTD&gt;1.2&lt;/VerDTD&gt;&lt;Node&gt;&lt;NodeName&gt;PerProviderSubscription&lt;/NodeName&gt;&lt;RTProperties&gt;&lt;Type&gt;&lt;DDFName&gt;urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0&lt;/DDFName&gt;&lt;/Type&gt;&lt;/RTProperties&gt;&lt;Node&gt;&lt;NodeName&gt;i001&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;HomeSP&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;FriendlyName&lt;/NodeName&gt;&lt;Value&gt;Test Profile B (RCOI)&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;FQDN&lt;/NodeName&gt;&lt;Value&gt;rcoi.passpoint.test&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;RoamingConsortiumOI&lt;/NodeName&gt;&lt;Value&gt;02B057&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;Credential&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;Realm&lt;/NodeName&gt;&lt;Value&gt;wlan.mnc340.mcc313.3gppnetwork.org&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;SIM&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;IMSI&lt;/NodeName&gt;&lt;Value&gt;313340*&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;EAPType&lt;/NodeName&gt;&lt;Value&gt;23&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/MgmtTree&gt;]]&gt;&lt;/PPSMO&gt;&lt;/PasspointProfile&gt;'/>
+        </string-array>
+        <int name="wifi.carrier_profiles_version_int" value="1796744095"/>
+        <string name="imsi_key_download_url_string">https://gist.githubusercontent.com/LevvvyE/f1212fbbd3eacaa7fec5a5a7849b4588/raw/imsi_key.json</string>
+        <int name="imsi_key_availability_int" value="2"/>
+        <boolean name="allow_metered_network_for_cert_download_bool" value="true"/>
+    </carrier_config>
+    <!-- Passpoint: test profiles A + B. IMSI privacy on. -->
+    <carrier_config override="0012">
+        <string-array name="wifi.passpoint_profiles_string_array" num="2">
+            <item value='&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;PasspointProfile&gt;&lt;PPSMO&gt;&lt;![CDATA[&lt;MgmtTree xmlns="syncml:dmddf1.2"&gt;&lt;VerDTD&gt;1.2&lt;/VerDTD&gt;&lt;Node&gt;&lt;NodeName&gt;PerProviderSubscription&lt;/NodeName&gt;&lt;RTProperties&gt;&lt;Type&gt;&lt;DDFName&gt;urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0&lt;/DDFName&gt;&lt;/Type&gt;&lt;/RTProperties&gt;&lt;Node&gt;&lt;NodeName&gt;i001&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;HomeSP&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;FriendlyName&lt;/NodeName&gt;&lt;Value&gt;Test Profile A (PLMN)&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;FQDN&lt;/NodeName&gt;&lt;Value&gt;plmn.passpoint.test&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;Credential&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;Realm&lt;/NodeName&gt;&lt;Value&gt;wlan.mnc340.mcc313.3gppnetwork.org&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;SIM&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;IMSI&lt;/NodeName&gt;&lt;Value&gt;313340*&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;EAPType&lt;/NodeName&gt;&lt;Value&gt;23&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/MgmtTree&gt;]]&gt;&lt;/PPSMO&gt;&lt;/PasspointProfile&gt;'/>
+            <item value='&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;PasspointProfile&gt;&lt;PPSMO&gt;&lt;![CDATA[&lt;MgmtTree xmlns="syncml:dmddf1.2"&gt;&lt;VerDTD&gt;1.2&lt;/VerDTD&gt;&lt;Node&gt;&lt;NodeName&gt;PerProviderSubscription&lt;/NodeName&gt;&lt;RTProperties&gt;&lt;Type&gt;&lt;DDFName&gt;urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0&lt;/DDFName&gt;&lt;/Type&gt;&lt;/RTProperties&gt;&lt;Node&gt;&lt;NodeName&gt;i001&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;HomeSP&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;FriendlyName&lt;/NodeName&gt;&lt;Value&gt;Test Profile B (RCOI)&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;FQDN&lt;/NodeName&gt;&lt;Value&gt;rcoi.passpoint.test&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;RoamingConsortiumOI&lt;/NodeName&gt;&lt;Value&gt;02B057&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;Credential&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;Realm&lt;/NodeName&gt;&lt;Value&gt;wlan.mnc340.mcc313.3gppnetwork.org&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;SIM&lt;/NodeName&gt;&lt;Node&gt;&lt;NodeName&gt;IMSI&lt;/NodeName&gt;&lt;Value&gt;313340*&lt;/Value&gt;&lt;/Node&gt;&lt;Node&gt;&lt;NodeName&gt;EAPType&lt;/NodeName&gt;&lt;Value&gt;23&lt;/Value&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/Node&gt;&lt;/MgmtTree&gt;]]&gt;&lt;/PPSMO&gt;&lt;/PasspointProfile&gt;'/>
+        </string-array>
+        <int name="wifi.carrier_profiles_version_int" value="1796744096"/>
+        <string name="imsi_key_download_url_string">https://gist.githubusercontent.com/LevvvyE/f1212fbbd3eacaa7fec5a5a7849b4588/raw/imsi_key.json</string>
+        <int name="imsi_key_availability_int" value="2"/>
+        <boolean name="allow_metered_network_for_cert_download_bool" value="true"/>
+    </carrier_config>
+</carrier_config_list>

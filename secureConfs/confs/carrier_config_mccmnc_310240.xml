@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<carrier_config_list>
+    <carrier_config>
+        <string-array name="carrier_certificate_string_array" num="4">
+            <item value="e8c6e35b255afef93fb5c26ca054415ee9bb407d2559d89fb337c3ee8fb88234"/>
+            <item value="53C5C43B38554B94CEC9E77C9205A49A6AC6D64B"/>
+            <item value="0ED07537B874D2F1B5F4B22B7D40D25CF1C39D0C902EBCB5B02EFE88C11BE9F1"/>
+            <item value="62D915DD8EA5D8138B89ADB4CABA71C1"/>
+        </string-array>
+        <string-array name="carrier_vvm_package_name_string_array" num="1">
+            <item value="com.dish.vvm"/>
+        </string-array>
+    </carrier_config>
+    <carrier_config gid1="6230">
+    </carrier_config>
+    <carrier_config gid1="6430">
+    </carrier_config>
+    <carrier_config gid1="6432">
+    </carrier_config>
+    <carrier_config gid1="6434">
+    </carrier_config>
+    <carrier_config gid1="6436">
+    </carrier_config>
+</carrier_config_list>
