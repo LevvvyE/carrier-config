@@ -1,0 +1,4821 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<apns version="1">	
+	<apn
+	 carrier="ereseller" 
+	 apn="ereseller" 
+	 protocol="IPV4V6" 
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6" 
+	 mmsc="http://mmsc.mobile.att.net" 
+	 mmsproxy="proxy.mobile.att.net" 
+	 mmsport="80" 
+	 mvno_type="gid" 
+	 mcc="310" 
+	 mnc="410" 
+	 mvno_match_data="3430" 
+	 user_editable="0" 
+	 user_visible="1" />
+	
+	<apn
+	 carrier="resellermht" 
+	 apn="resellermht" 
+	 protocol="IPV4V6" 
+	 type="dun" 
+	 roaming_protocol="IPV4V6" 
+	 mvno_type="gid" 
+	 mcc="310" 
+	 mnc="410" 
+	 mvno_match_data="3430" 
+	 user_editable="0" 
+	 user_visible="1" />
+	
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3430"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3442"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3442"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3442"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3432"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3432"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3432"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3444"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3444"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3444"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3436"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3436"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3436"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3448"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3448"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3448"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3438"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3438"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3438"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3440"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3440"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3440"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3450"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3450"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3450"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ereseller"
+	 apn="ereseller"
+	 protocol="IPV4V6"
+	 type="default,mms,supl,fota,xcap"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mmsc.mobile.att.net"
+	 mmsproxy="proxy.mobile.att.net"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3452"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="resellermht"
+	 apn="resellermht"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3452"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="410"
+	 mvno_match_data="3452"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="boost.data"
+	 protocol="IPV6"
+	 type="default,mms"
+	 roaming_protocol="IPV4"
+	 mmsc="http://sprboost.mmsmvno.com/mms/wapenc"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6230"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="pam"
+	 apn="boost.tether"
+	 protocol="IPV6"
+	 type="dun"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6230"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="boost.data"
+	 protocol="IPV6"
+	 type="fota"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6230"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6230"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="wireless.dish.com"
+	 protocol="IPV4V6"
+	 type="default,mms"
+	 roaming_protocol="IPV4"
+	 mmsc="http://wholesale.mmsmvno.com/mms/wapenc"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6430"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="hotspot"
+	 apn="tethering.dish.com"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6430"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="wireless.dish.com"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6430"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6430"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="wireless.dish.com"
+	 protocol="IPV4V6"
+	 type="default,mms"
+	 roaming_protocol="IPV4"
+	 mmsc="http://wholesale.mmsmvno.com/mms/wapenc"
+	 mmsport="80"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6432"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="hotspot"
+	 apn="tethering.dish.com"
+	 protocol="IPV4V6"
+	 type="dun"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6432"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="wireless.dish.com"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6432"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="310"
+	 mnc="240"
+	 mvno_match_data="6432"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="default,mms"
+		roaming_protocol="IPV4"
+		mmsc="http://wholesale.mmsmvno.com/mms/wapenc"
+		mmsport="80"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6438"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="hotspot"
+		apn="tethering.dish.com"
+		protocol="IPV4V6"
+		type="dun"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6438"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6438"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6438"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="default,mms"
+		roaming_protocol="IPV4"
+		mmsc="http://wholesale.mmsmvno.com/mms/wapenc"
+		mmsport="80"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6440"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="hotspot"
+		apn="tethering.dish.com"
+		protocol="IPV4V6"
+		type="dun"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6440"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6440"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6440"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="default,mms"
+		roaming_protocol="IPV4"
+		mmsc="http://wholesale.mmsmvno.com/mms/wapenc"
+		mmsport="80"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6442"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="hotspot"
+		apn="tethering.dish.com"
+		protocol="IPV4V6"
+		type="dun"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6442"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="wireless.dish.com"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6442"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="310"
+		mnc="240"
+		mvno_match_data="6442"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6838"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="313"
+	 mnc="340"
+	 mvno_match_data="6838"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="313"
+		mnc="340"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6838"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="208"
+	 mnc="09"
+	 mvno_match_data="6838"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="0" />
+
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="208"
+		mnc="09"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6332"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6732"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6530"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6538"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6738"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6630"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6830"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7330"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="7530"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6636"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6836"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="internet"
+	 apn="internet"
+	 protocol="IPV4V6"
+	 type="default,supl,dun"
+	 roaming_protocol="IPV4V6"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ota"
+	 apn="ota"
+	 protocol="IPV4V6"
+	 type="fota"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="ims"
+	 apn="ims"
+	 protocol="IPV4V6"
+	 type="ims"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="xcap"
+	 apn="xcap"
+	 protocol="IPV4V6"
+	 type="xcap,mms"
+	 roaming_protocol="IPV4V6"
+	 mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+	 mmsport="8080"
+	 authtype="0"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="1" />
+
+	<apn
+	 carrier="sos"
+	 apn="sos"
+	 protocol="IPV4V6"
+	 type="emergency"
+	 roaming_protocol="IPV4V6"
+	 mvno_type="gid"
+	 mcc="302"
+	 mnc="220"
+	 mvno_match_data="6638"
+	 user_editable="0"
+	 user_visible="0" />
+
+	<apn
+	 carrier="internet" 
+	 apn="internet" 
+	 protocol="IPV4V6" 
+	 type="default,supl,dun" 
+	 roaming_protocol="IPV4V6" 
+	 mmsport="8080" 
+	 authtype="0" 
+	 mvno_type="gid" 
+	 mcc="302" 
+	 mnc="220" 
+	 mvno_match_data="6838" 
+	 user_editable="0" 
+	 user_visible="1" />
+	
+	<apn
+	 carrier="ota" 
+	 apn="ota" 
+	 protocol="IPV4V6" 
+	 type="fota" 
+	 roaming_protocol="IPV4V6" 
+	 mvno_type="gid" 
+	 mcc="302" 
+	 mnc="220" 
+	 mvno_match_data="6838" 
+	 user_editable="0" 
+	 user_visible="1" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8030"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="8038"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9030"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9032"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9034"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9036"
+		user_editable="0"
+		user_visible="0" />
+
+	<apn
+		carrier="internet"
+		apn="internet"
+		protocol="IPV4V6"
+		type="default,supl,dun"
+		roaming_protocol="IPV4V6"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ota"
+		apn="ota"
+		protocol="IPV4V6"
+		type="fota"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="ims"
+		apn="ims"
+		protocol="IPV4V6"
+		type="ims"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="xcap"
+		apn="xcap"
+		protocol="IPV4V6"
+		type="xcap,mms"
+		roaming_protocol="IPV4V6"
+		mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
+		mmsport="8080"
+		authtype="0"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="1" />
+
+	<apn
+		carrier="sos"
+		apn="sos"
+		protocol="IPV4V6"
+		type="emergency"
+		roaming_protocol="IPV4V6"
+		mvno_type="gid"
+		mcc="302"
+		mnc="220"
+		mvno_match_data="9038"
+		user_editable="0"
+		user_visible="0" />
+</apns>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<carrier_customization_list>
+    <carrier_customization>
+        <boolean name="enable_dsds" value="false"/>
+        <boolean name="enable_installer" value="true"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">enabled</string>
+            <string name="com.dish.vvm">enabled</string>
+            <string name="com.aura.news.hashtag.news">enabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Universal Dish MVNO -->
+    <carrier_customization gid1="3438">
+    </carrier_customization>
+
+    <!-- Gen Mobile -->
+    <carrier_customization gid1="3430">
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Gen Mobile DSDS -->
+    <carrier_customization gid1="3442">
+        <boolean name="enable_dsds" value="true" />
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Boost Mobile Wireless -->
+    <carrier_customization gid1="3432">
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Boost Mobile Wireless DSDS -->
+    <carrier_customization gid1="3444">
+        <boolean name="enable_dsds" value="true" />
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Boost Infinite -->
+    <carrier_customization gid1="3434">
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Boost Infinite DSDS -->
+    <carrier_customization gid1="3446">
+        <boolean name="enable_dsds" value="true" />
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Republic Wireless -->
+    <carrier_customization gid1="3436">
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Republic Wireless DSDS -->
+    <carrier_customization gid1="3448">
+        <boolean name="enable_dsds" value="true" />
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Dish Genesis Wireless brand supporting DSDS -->
+    <carrier_customization gid1="3440">
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+        <boolean name="enable_dsds" value="true" />
+    </carrier_customization>
+
+    <!-- Ting wireless-->
+    <carrier_customization gid1="3450">
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+    <!-- Ting Wireless DSDS -->
+    <carrier_customization gid1="3452">
+        <boolean name="enable_dsds" value="true" />
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+        <preloaded_contacts>
+            <string name="Care Services">611</string>
+            <string name="Check Balance">225</string>
+            <string name="Add Payment">233</string>
+        </preloaded_contacts>
+    </carrier_customization>
+
+</carrier_customization_list>

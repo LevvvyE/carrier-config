@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<carrier_customization_list>
+
+    <carrier_customization>
+        <boolean name="enable_installer" value="true"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">enabled</string>
+            <string name="com.dish.vvm">enabled</string>
+            <string name="com.aura.news.hashtag.news">enabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Gen Mobile -->
+    <carrier_customization gid1="6636">
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Gen Mobile DSDS-->
+    <carrier_customization gid1="6836">
+        <application_enablement>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- New Enterprise Brand -->
+    <carrier_customization gid1="6638">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- New Enterprise Brand DSDS-->
+    <carrier_customization gid1="6838">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="8030">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="8032">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="8034">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="8036">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="8038">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="9030">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="9032">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="9034">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="9036">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+
+    <!-- Enterprise -->
+    <carrier_customization gid1="9038">
+        <boolean name="enable_installer" value="false"/>
+        <application_enablement>
+            <string name="com.aura.oobe.dish">disabled</string>
+            <string name="com.dish.vvm">disabled</string>
+            <string name="com.aura.news.hashtag.news">disabled</string>
+        </application_enablement>
+    </carrier_customization>
+</carrier_customization_list>
